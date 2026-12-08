@@ -1,0 +1,70 @@
+{
+  "page": 1,
+  "perPage": 200,
+  "totalItems": 4,
+  "totalPages": 1,
+  "items": [
+    {
+      "id": "sys01",
+      "name": "minipc-01",
+      "host": "192.0.2.11",
+      "port": "45876",
+      "status": "up",
+      "updated": "2026-12-08 12:00:00.000Z",
+      "info": {
+        "h": "minipc-01",
+        "cpu": 12,
+        "mp": 40,
+        "dp": 55,
+        "sv": [8, 0],
+        "ls": 1765195200
+      }
+    },
+    {
+      "id": "sys02",
+      "name": "minipc-02",
+      "host": "192.0.2.12",
+      "port": "45876",
+      "status": "up",
+      "updated": "2026-12-08 12:00:00.000Z",
+      "info": {
+        "h": "minipc-02",
+        "cpu": 8,
+        "mp": 40,
+        "dp": 55,
+        "efs": {"raiz": 55, "datos": 91},
+        "sv": [4, 0]
+      }
+    },
+    {
+      "id": "sys03",
+      "name": "minipc-03",
+      "host": "192.0.2.13",
+      "port": "45876",
+      "status": "down",
+      "updated": "2026-12-08 10:00:00.000Z",
+      "info": {
+        "h": "minipc-03",
+        "cpu": 3,
+        "mp": 30,
+        "dp": 40,
+        "sv": [4, 0]
+      }
+    },
+    {
+      "id": "sys04",
+      "name": "minipc-04",
+      "host": "192.0.2.14",
+      "port": "45876",
+      "status": "up",
+      "updated": "2026-12-08 12:00:00.000Z",
+      "info": {
+        "h": "minipc-04",
+        "cpu": 20,
+        "mp": 95,
+        "dp": 10,
+        "sv": [6, 2]
+      }
+    }
+  ]
+}

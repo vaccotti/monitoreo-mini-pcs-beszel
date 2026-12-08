@@ -1,0 +1,28 @@
+# Secretos y configuracion real. Los ejemplos (.env.example, hosts.example) si se versionan.
+.env
+.env.*
+!.env.example
+hosts.local
+scripts/hosts.local
+
+# Datos del hub y del agente
+beszel_data/
+beszel_agent_data/
+beszel_socket/
+
+# Claves y certificados reales
+*.pem
+*.key
+*.crt
+id_rsa
+id_ed25519
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.pytest_cache/
+
+# Registros
+*.log
