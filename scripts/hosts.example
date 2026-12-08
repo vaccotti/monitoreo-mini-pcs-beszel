@@ -1,0 +1,15 @@
+# Lista opcional para el ping del informe diario.
+# Copia a scripts/hosts.local (ese archivo está en .gitignore) y pon ahí tus equipos.
+# Formato: nombre direccion
+# Una sola columna tambien vale: se usa como nombre y como direccion.
+#
+# 192.0.2.0/24 es documentación (TEST-NET-1, RFC 5737). No son equipos reales.
+
+minipc-01 192.0.2.11
+minipc-02 192.0.2.12
+minipc-03 192.0.2.13
+minipc-04 192.0.2.14
+minipc-05 192.0.2.15
+minipc-06 192.0.2.16
+minipc-07 192.0.2.17
+# pc-windows 192.0.2.20
